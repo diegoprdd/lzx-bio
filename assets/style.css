@@ -67,7 +67,7 @@ a:focus-visible { outline: 3px solid var(--dourado); outline-offset: 3px; }
 /* Rodapé escuro */
 .rodape { margin-top: 40px; padding: 40px 16px 28px; background: var(--marinho); color: rgba(255, 255, 255, 0.6); }
 .frase { margin: 0 0 24px; font-size: 26px; line-height: 1.15; color: rgba(255, 255, 255, 0.72); }
-.redes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.redes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .redes a {
   display: grid; gap: 14px; padding: 14px 12px; border-radius: 16px; text-decoration: none; color: #fff; font-weight: 600;
   background: linear-gradient(160deg, rgba(39, 48, 66, 0.95), rgba(30, 37, 48, 0.9)); border: 1px solid rgba(207, 175, 108, 0.28);
